@@ -1,0 +1,100 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "615177ad8d8723bffef2a91fed45843826e0396e64d088707782a089c6644eed",
+    "stateRoot": "sha256-029f95dc06db38bd243e2909151727f545ed5172fa9718e3c776226dbf621fad"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_48acb1f0629e400cb1743686",
+    "createdAt": "2026-12-19T01:17:07.789Z",
+    "imageId": "duet",
+    "byteSha256": "615177ad8d8723bffef2a91fed45843826e0396e64d088707782a089c6644eed",
+    "stateRoot": "sha256-029f95dc06db38bd243e2909151727f545ed5172fa9718e3c776226dbf621fad",
+    "query": "\"별사탕\" \"5개 이상\"",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 20,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-029f95dc06db38bd243e2909151727f545ed5172fa9718e3c776226dbf621fad",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "별사탕",
+              "phrase": true
+            },
+            {
+              "text": "5개 이상",
+              "phrase": true
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-1d1c785f8cafd0a49530f9093a3871899b643821f2d8a57373aceefc8e816170",
+      "hits": [
+        {
+          "objectId": "sha256-ba0678075713263561ef931977728b62520a15095362791666bd2a00771bf8ee",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-0bb8a6cc141365c23344b1a3a4745c94ecd7e92bdf42589a2851c528557435c7"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-029f95dc06db38bd243e2909151727f545ed5172fa9718e3c776226dbf621fad",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-1d1c785f8cafd0a49530f9093a3871899b643821f2d8a57373aceefc8e816170",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-ba0678075713263561ef931977728b62520a15095362791666bd2a00771bf8ee",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-58e5a6582029fe79721ef52c8ccafd3a550bbf6e8ffcab07ab55bb57d5857bf6"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-ba0678075713263561ef931977728b62520a15095362791666bd2a00771bf8ee",
+        "start": 0,
+        "end": 445
+      }
+    ]
+  }
+}
